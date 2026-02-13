@@ -7,7 +7,7 @@ class UsersTest {
 
     @Karate.Test
     Karate testUi() {
-        return NOTKarate.run("");
+        return Karate.run("");
     }
 
 }
